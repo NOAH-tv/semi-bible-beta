@@ -1,0 +1,38 @@
+.voice-library{max-width:1120px;margin:auto;min-width:0;color:inherit}
+.library-heading{display:flex;justify-content:space-between;align-items:center;gap:18px;flex-wrap:wrap;margin-bottom:24px}
+.library-heading h1{font-size:clamp(24px,3vw,32px);margin:0}
+.voice-library label{font-size:12px;display:flex;align-items:center;gap:10px}
+.voice-library select{color:inherit;background:#ffffff0a;border:1px solid #ffffff40;border-radius:12px;padding:10px 14px;min-height:44px;font:inherit;max-width:100%}
+.voice-library option{background:#16485c;color:#fff}
+.library-layout{display:grid;grid-template-columns:minmax(240px,.8fr) minmax(0,1.5fr);gap:24px;align-items:start}
+.library-player,.library-reader-shell{border:1px solid #ffffff35;border-radius:24px;padding:24px;background:#ffffff06;min-width:0}
+.library-player{position:sticky;top:22px}
+.library-player h2{font-size:22px;margin:0 0 10px;line-height:1.5}
+.library-player .muted{font-size:12px;line-height:1.7}
+#library-status{font-size:12px;line-height:1.7;min-height:2em;margin:12px 0}
+.library-controls{display:flex;justify-content:space-around;align-items:center;gap:12px;margin:20px 0}
+.library-controls button{display:grid;place-items:center;min-height:48px;min-width:48px;border-radius:50%;color:inherit}
+.library-controls .library-play{width:64px;height:64px;background:#edf8ff;color:#174777;border:0}
+.library-controls .icon{width:24px;height:24px}
+.library-controls button:disabled{opacity:.3;cursor:default}
+#library-seek{width:100%;min-width:0;min-height:28px;accent-color:#d1eee4;cursor:pointer}
+.library-time{text-align:right;font-size:12px;font-variant-numeric:tabular-nums;margin:4px 0 20px}
+.library-options{display:flex;gap:12px;justify-content:space-between;flex-wrap:wrap}
+.library-settings>summary{font-size:12px;cursor:pointer;min-height:40px;padding:10px 0}
+.library-settings[open]>.library-options{margin-top:8px}
+.library-follow{padding:16px 0;margin-top:8px;min-height:44px;cursor:pointer}
+.library-follow input{width:20px;height:20px;accent-color:#a9d9c9}
+.library-help{font-size:12px;line-height:1.8;border-top:1px solid #ffffff25;padding-top:12px}
+.library-help summary{cursor:pointer;min-height:32px}
+.library-help p{margin:8px 0}
+.library-reader-title{font-size:16px;margin-bottom:14px}
+#library-reader{position:relative;max-height:65svh;overflow:auto;overscroll-behavior:contain;scroll-padding-block:20px;border-radius:14px}
+#library-reader p{display:flex;align-items:baseline;gap:14px;padding:17px 14px;margin:0 0 6px;border-left:3px solid transparent;font-size:clamp(18px,2vw,22px);line-height:1.95;border-radius:0 14px 14px 0;word-break:keep-all;overflow-wrap:anywhere;opacity:.65}
+#library-reader p.current{opacity:1;border-color:#c0e7dc;background:#ffffff10}
+#library-reader.library-whole-chapter p{opacity:1}
+.library-verse-number{font-size:11px;min-width:18px;font-variant-numeric:tabular-nums}
+.voice-library :is(button,select,input):focus-visible,#library-reader:focus-visible{outline:2px solid currentColor;outline-offset:3px}
+.voice-collection .library-entry{margin-top:14px;display:flex;gap:10px;justify-content:center;align-items:center;width:100%;min-height:48px}
+body[data-view="library"] #main{max-width:1200px;width:100%;margin-inline:auto;padding-inline:clamp(16px,4vw,48px);box-sizing:border-box}
+@media(max-width:700px){body[data-view="library"] .topbar,body[data-view="library"] .touch-whisper{display:none}body[data-view="library"] #main{padding-top:calc(14px + env(safe-area-inset-top))}.library-layout{grid-template-columns:minmax(0,1fr);gap:16px}.library-player{position:static;padding:16px 20px}.library-reader-shell{padding:16px 12px}.library-controls{margin:8px 0}.library-controls .library-play{width:54px;height:54px}.library-help{margin-top:0}.library-heading{gap:14px;margin-bottom:18px}.library-heading h1{font-size:22px}.library-player h2{font-size:18px;margin-bottom:6px}.library-player .muted{font-size:11px}#library-status{margin:6px 0;min-height:1.7em}.library-time{margin:0 0 4px}#library-reader{max-height:52svh}.library-options{justify-content:flex-start;gap:18px}}
+@media(prefers-reduced-motion:reduce){#library-reader{scroll-behavior:auto}}
